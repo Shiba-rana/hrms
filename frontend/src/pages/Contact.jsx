@@ -76,13 +76,13 @@ const Contact = () => {
         </div>
 
         <div className="relative z-10 text-center px-4">
-          <span className="text-amber-400 font-semibold tracking-[0.3em] uppercase text-sm mb-4 block animate-fade-in">
+          <span className="text-[#0f7d12] font-semibold tracking-[0.3em] uppercase text-sm mb-4 block animate-fade-in">
             Get In Touch
           </span>
           <h1 className="text-4xl md:text-6xl font-serif text-white mb-6 drop-shadow-lg italic">
             Contact Us
           </h1>
-          <div className="w-24 h-1 bg-amber-500 mx-auto"></div>
+          <div className="w-24 h-1 bg-[#0f7d12] mx-auto"></div>
         </div>
       </section>
 
@@ -101,43 +101,43 @@ const Contact = () => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border border-amber-50 hover:shadow-md transition-shadow">
-                <div className="p-3 bg-amber-100 rounded-xl text-amber-600">
+              <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border border-[#0f7d12] hover:shadow-md transition-shadow">
+                <div className="p-3 bg-[#0f7d12] rounded-xl text-white">
                   <FaMapMarkerAlt size={24} />
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 mb-1">Our Address</h4>
                   <p className="text-gray-500 text-sm leading-relaxed">
-                    123 Luxury Lane, Heritage District,<br />
-                    City Center, 560001
+                    123 Luxury Avenue, Suite 100,<br />
+                    New Delhi, India
                   </p>
-                </div>
+                </div>  
               </div>
 
-              <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border border-amber-50 hover:shadow-md transition-shadow">
-                <div className="p-3 bg-amber-100 rounded-xl text-amber-600">
+              <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border border-[#0f7d12] hover:shadow-md transition-shadow">
+                <div className="p-3 bg-[#0f7d12] rounded-xl text-white">
                   <FaPhoneAlt size={24} />
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 mb-1">Phone Number</h4>
-                  <p className="text-gray-500 text-sm">+1 (234) 567-8900</p>
-                  <p className="text-gray-500 text-sm">+1 (234) 567-8901</p>
+                  <p className="text-gray-500 text-sm">+91 9964789765</p>
+                  <p className="text-gray-500 text-sm">+91 9611222988</p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border border-amber-50 hover:shadow-md transition-shadow">
-                <div className="p-3 bg-amber-100 rounded-xl text-amber-600">
+              <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border border-[#0f7d12] hover:shadow-md transition-shadow">
+                <div className="p-3 bg-[#0f7d12] rounded-xl text-white">
                   <FaEnvelope size={24} />
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 mb-1">Email ID</h4>
-                  <p className="text-gray-500 text-sm">info@hms-luxury.com</p>
-                  <p className="text-gray-500 text-sm">support@hms-luxury.com</p>
+                  <p className="text-gray-500 text-sm">info@hrmshospitality.com</p>
+                  <p className="text-gray-500 text-sm">support@hrmsluxury.com</p>
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border border-amber-50 hover:shadow-md transition-shadow">
-                <div className="p-3 bg-amber-100 rounded-xl text-amber-600">
+              <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border border-[#0f7d12] hover:shadow-md transition-shadow">
+                <div className="p-3 bg-[#0f7d12] rounded-xl text-white">
                   <FaClock size={24} />
                 </div>
                 <div>
@@ -152,7 +152,7 @@ const Contact = () => {
           </div>
 
           {/* Contact Form */}
-          <div className="bg-white p-8 md:p-12 rounded-3xl shadow-xl shadow-amber-900/5 border border-amber-100">
+          <div className="bg-white p-8 md:p-12 rounded-3xl shadow-xl shadow-[#0f7d12]/5 border border-[#0f7d12]">
             <h3 className="text-2xl font-serif mb-8 text-gray-900">Send us a Message</h3>
             
             {statusMsg && (
@@ -177,7 +177,7 @@ const Contact = () => {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#0f7d12] focus:ring-2 focus:ring-[#0f7d12] outline-none transition-all"
                     placeholder="Your Name"
                   />
                 </div>
@@ -189,7 +189,7 @@ const Contact = () => {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#0f7d12] focus:ring-2 focus:ring-[#0f7d12] outline-none transition-all"
                     placeholder="Your Email"
                   />
                 </div>
@@ -209,7 +209,7 @@ const Contact = () => {
                     pattern="[0-9]{10}"
                     title="Please enter a valid 10-digit mobile number"
                     onInput={(e) => (e.target.value = e.target.value.replace(/[^0-9]/g, ''))}
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#0f7d12] focus:ring-2 focus:ring-[#0f7d12] outline-none transition-all"
                     placeholder="Enter 10 digit number"
                   />
                 </div>
@@ -221,7 +221,7 @@ const Contact = () => {
                     value={formData.subject}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#0f7d12] focus:ring-2 focus:ring-[#0f7d12] outline-none transition-all"
                     placeholder="Subject"
                   />
                 </div>
@@ -235,7 +235,7 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   rows="5"
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none transition-all resize-none"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#0f7d12] focus:ring-2 focus:ring-[#0f7d12] outline-none transition-all resize-none"
                   placeholder="How can we help you?"
                 ></textarea>
               </div>
@@ -243,7 +243,7 @@ const Contact = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-4 rounded-xl shadow-lg shadow-amber-600/20 transition-all flex items-center justify-center gap-2 group disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full bg-[#0f7d12] hover:bg-[#0f7d12] text-white font-bold py-4 rounded-xl shadow-lg shadow-[#0f7d12]/20 transition-all flex items-center justify-center gap-2 group disabled:opacity-70 disabled:cursor-not-allowed"
               >
                 <span>{isSubmitting ? "Sending..." : "Send Message"}</span>
                 {!isSubmitting && <FaPaperPlane className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />}

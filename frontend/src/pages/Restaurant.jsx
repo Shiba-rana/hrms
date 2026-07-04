@@ -256,7 +256,7 @@ const Restaurant = () => {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-5 bg-[#0f7d12] text-white font-bold rounded-2xl shadow-xl shadow-amber-200 hover:bg-[#0f7d12] active:scale-[0.99] transition-all text-xl mt-4 disabled:opacity-70 disabled:cursor-not-allowed"
+                  className="w-full py-5 bg-[#0f7d12] text-white font-bold rounded-2xl hover:bg-[#0f7d12] active:scale-[0.99] transition-all text-xl mt-4 disabled:opacity-70 disabled:cursor-not-allowed"
                 >
                   {isSubmitting ? "Submitting..." : "Book Your Table"}
                 </button>
@@ -358,10 +358,10 @@ const Restaurant = () => {
                 ) : (
                   <div className="py-20 text-center space-y-6">
                     <div className="size-20 bg-zinc-800 rounded-full flex items-center justify-center mx-auto border border-zinc-700">
-                      <CiBurger size={40} className="text-zinc-600" />
+                      <CiBurger size={40} className="text-[#0f7d12]" />
                     </div>
                     <div className="max-w-xs mx-auto">
-                      <p className="text-zinc-400 font-medium">
+                      <p className="text-[#0f7d12] font-medium">
                         No active reservations found.
                       </p>
                       <p className="text-zinc-600 text-xs mt-2 leading-relaxed">

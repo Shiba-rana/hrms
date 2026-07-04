@@ -54,13 +54,13 @@ const Gallery = () => {
         </div>
 
         <div className="relative z-10 text-center px-4">
-          <span className="text-amber-400 font-semibold tracking-[0.3em] uppercase text-sm mb-4 block animate-fade-in">
+          <span className="text-[#0f7d12] font-semibold tracking-[0.3em] uppercase text-sm mb-4 block animate-fade-in">
             Visual Journey
           </span>
           <h1 className="text-4xl md:text-6xl font-serif text-white mb-6 drop-shadow-lg italic">
             Our Gallery
           </h1>
-          <div className="w-24 h-1 bg-amber-500 mx-auto"></div>
+          <div className="w-24 h-1 bg-[#0f7d12] mx-auto"></div>
         </div>
       </section>
 
@@ -73,8 +73,8 @@ const Gallery = () => {
               onClick={() => setFilter(cat)}
               className={`px-8 py-2 rounded-full font-medium transition-all duration-300 border ${
                 filter === cat
-                  ? "bg-amber-600 text-white border-amber-600 shadow-lg shadow-amber-600/20"
-                  : "bg-white text-gray-600 border-gray-200 hover:border-amber-400 hover:text-amber-600"
+                  ? "bg-[#0f7d12] text-white border-[#0f7d12] shadow-lg shadow-[#0f7d12]/20"
+                  : "bg-white text-[#0f7d12] border-[#0f7d12] hover:border-[#0f7d12] hover:text-[#0f7d12]"
               }`}
             >
               {cat}
@@ -87,7 +87,7 @@ const Gallery = () => {
       <section className="max-w-7xl mx-auto px-4 md:px-8 mt-12">
         {loading ? (
           <div className="flex justify-center items-center h-64">
-            <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-amber-600"></div>
+            <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-[#0f7d12]"></div>
           </div>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -124,7 +124,7 @@ const Gallery = () => {
                   
                   {/* Overlay */}
                   <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-6 flex flex-col justify-end">
-                    <span className="text-amber-400 text-xs font-bold tracking-widest uppercase mb-1">
+                    <span className="text-[#0f7d12] text-xs font-bold tracking-widest uppercase mb-1">
                       {item.category}
                     </span>
                     <h3 className="text-white text-xl font-serif mb-2">{item.caption}</h3>
@@ -181,7 +181,7 @@ const Gallery = () => {
                 />
               )}
               <div className="p-8 text-center bg-linear-to-t from-black to-transparent">
-                <span className="text-amber-500 text-sm font-bold tracking-[0.2em] uppercase mb-2 block">
+                <span className="text-[#0f7d12] text-sm font-bold tracking-[0.2em] uppercase mb-2 block">
                   {selectedItem.category}
                 </span>
                 <h2 className="text-white text-3xl font-serif italic">{selectedItem.caption}</h2>

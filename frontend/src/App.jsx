@@ -1,5 +1,5 @@
 import { Routes, Route} from "react-router-dom";
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useState } from "react";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -16,6 +16,7 @@ import BookingSuccess from "./pages/BookingSuccess";
 import Dashboard from "./pages/Dashboard";
 import ScrollToTop from "./components/ScrollToTop";
 import ProtectedRoute from "./components/ProtectedRoute";
+import LoadingScreen from "./components/LoadingScreen";
 
 // Admin Pages (Lazy Loaded)
 const AdminLayout = lazy(() => import("./components/Admin/AdminLayout"));
@@ -42,12 +43,15 @@ const RestaurantBilling = lazy(() => import("./pages/Admin/RestaurantBilling"));
 const GalleryManagement = lazy(() => import("./pages/Admin/GalleryManagement"));
 
 function App() {
+  const [appLoading, setAppLoading] = useState(true);
+
   return (
     <>
+      {appLoading && <LoadingScreen onFinished={() => setAppLoading(false)} />}
       <ScrollToTop />
       <Suspense fallback={
         <div className="flex items-center justify-center min-h-screen bg-zinc-50">
-          <div className="animate-spin rounded-full h-10 w-10 border-t-2 border-b-2 border-amber-600"></div>
+          <div className="animate-spin rounded-full h-10 w-10 border-t-2 border-b-2 border-[#0f7d12]"></div>
         </div>
       }>
         <Routes>
