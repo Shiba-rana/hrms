@@ -125,6 +125,7 @@ app.use((req, res) => {
 // Error Handling
 app.use(errorMiddleware);
 
+// Start Server
 const PORT = ENV.PORT || 3005;
 const server = app.listen(PORT, () => {
     console.log(`Server is running at http://localhost:${PORT}`);
